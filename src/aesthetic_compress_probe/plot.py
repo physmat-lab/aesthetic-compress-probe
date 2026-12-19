@@ -52,7 +52,7 @@ def render_pareto_chart(report: AestheticReport, out_path: Path) -> Path:
         ax1.annotate(
             f"Best 8-bit Lossless\n{best_pt.compression_x:.0f}x (PSNR {best_pt.psnr_db:.1f} dB)",
             xy=(best_pt.compression_x, best_pt.max_abs_err),
-            xytext=(best_pt.compression_x * 0.25, best_pt.max_abs_err * 0.22),
+            xytext=(best_pt.compression_x * 0.68, best_pt.max_abs_err * 0.06),
             color=emerald,
             fontsize=8.8,
             fontweight="bold",
