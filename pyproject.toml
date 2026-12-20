@@ -9,8 +9,12 @@ description = "Perceptual (<1/255) and aesthetic saliency-focus compression Pare
 readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.10"
-authors = [{name = "SiliconProbe Lab", email = "fanmo2004@outlook.com"}]
+authors = [{name = "PhysMat Lab", email = "hello@physmatlab.com"}]
 keywords = ["compression", "perception", "aesthetics", "graphics", "pareto"]
+
+[project.urls]
+Homepage = "https://physmatlab.com/3d/"
+Repository = "https://github.com/physmat-lab/aesthetic-compress-probe"
 
 [project.scripts]
 aesthetic-compress-probe = "aesthetic_compress_probe.cli:main"
