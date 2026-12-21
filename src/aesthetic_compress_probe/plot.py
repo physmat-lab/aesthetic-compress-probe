@@ -86,7 +86,7 @@ def render_pareto_chart(report: AestheticReport, out_path: Path) -> Path:
     fig.text(
         0.985,
         0.015,
-        "SiliconProbe Lab · aesthetic-compress-probe (MIT)",
+        "PhysMat Lab · aesthetic-compress-probe (MIT)",
         ha="right",
         color="#64748b",
         fontsize=8.5,
