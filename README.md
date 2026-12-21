@@ -24,8 +24,8 @@ aesthetic-compress-probe --image frame.png --out results/
 ## Live Showcase & Licensing
 
 - **Empirical Lab Portal & 4K Benchmarks**: https://physmatlab.com/
-- **Commercial Licensing & Custom GPU / Optics / AI Optimization**: `fanmo2004@outlook.com`
+- **Commercial Licensing & Custom GPU / Optics / AI Optimization**: `licensing@physmatlab.com`
 
 ## License
 
-MIT — MoFan · PhysMat Lab (`fanmo2004@outlook.com`)
+MIT — PhysMat Lab (`hello@physmatlab.com`)
