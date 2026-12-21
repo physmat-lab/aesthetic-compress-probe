@@ -1,0 +1,2 @@
+[console_scripts]
+aesthetic-compress-probe = aesthetic_compress_probe.cli:main
