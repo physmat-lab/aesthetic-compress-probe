@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "aesthetic-compress-probe"
-version = "0.1.1"
+version = "0.1.2"
 description = "Perceptual (<1/255) and aesthetic saliency-focus compression Pareto benchmark"
 readme = "README.md"
 license = {text = "MIT"}
